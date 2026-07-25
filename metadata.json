@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: CineStream OTT \u0026 Media Player",
+  "description": "All-in-One OTT Streaming Hub, Custom Media Player with Multi-Language Audio/Subtitles, Video Quality Switcher \u0026 Streaming Diagnostic Solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

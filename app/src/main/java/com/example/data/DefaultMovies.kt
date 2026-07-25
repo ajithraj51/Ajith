@@ -1,0 +1,140 @@
+package com.example.data
+
+object DefaultMovies {
+    // Reliable public MP4 & HLS video streams for real playback testing
+    const val VIDEO_URL_1 = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+    const val VIDEO_URL_2 = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4"
+    const val VIDEO_URL_3 = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+    const val VIDEO_URL_4 = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+    const val VIDEO_URL_5 = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4"
+    const val VIDEO_URL_6 = "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"
+
+    val list = listOf(
+        MovieEntity(
+            id = 1,
+            title = "Cyber Horizon: 2099",
+            platform = "Netflix",
+            description = "In a futuristic neon metropolis, a rogue hacker uncovers a dark network conspiracy that threatens neural links across the globe.",
+            posterUrl = "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=800&auto=format&fit=crop&q=80",
+            bannerUrl = "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=1200&auto=format&fit=crop&q=80",
+            videoUrl = VIDEO_URL_1,
+            genre = "Sci-Fi",
+            language = "Hindi, English, Tamil",
+            rating = 9.2,
+            durationMinutes = 142,
+            releaseYear = 2025,
+            qualities = "Auto, 4K Ultra HD, 1080p, 720p, 480p",
+            audioTracks = "Hindi (Dolby Atmos), English, Tamil, Telugu",
+            subtitles = "English, Hindi, Tamil, Off",
+            isFavorite = true,
+            watchProgressSeconds = 1200,
+            totalDurationSeconds = 8520,
+            isCustomUserAdded = false
+        ),
+        MovieEntity(
+            id = 2,
+            title = "RRR 2: Rise of Kingdoms",
+            platform = "JioCinema",
+            description = "An epic historical action saga following legendary warriors uniting against tyrannical empires across ancient India.",
+            posterUrl = "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&auto=format&fit=crop&q=80",
+            bannerUrl = "https://images.unsplash.com/photo-1568832359672-e36cf5d74f54?w=1200&auto=format&fit=crop&q=80",
+            videoUrl = VIDEO_URL_5,
+            genre = "Action",
+            language = "Telugu, Hindi, Tamil, Malayalam",
+            rating = 9.5,
+            durationMinutes = 180,
+            releaseYear = 2025,
+            qualities = "Auto, 1080p Full HD, 720p, 480p, 360p",
+            audioTracks = "Telugu (Original), Hindi, Tamil, Malayalam, Kannada",
+            subtitles = "English, Hindi, Telugu, Off",
+            isFavorite = true,
+            watchProgressSeconds = 3400,
+            totalDurationSeconds = 10800,
+            isCustomUserAdded = false
+        ),
+        MovieEntity(
+            id = 3,
+            title = "The Dark Citadel",
+            platform = "Prime Video",
+            description = "A fantasy adventure where a young apprentice must decipher an ancient glyph to seal the realm of shadows.",
+            posterUrl = "https://images.unsplash.com/photo-1514539079130-25950c84af65?w=800&auto=format&fit=crop&q=80",
+            bannerUrl = "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=1200&auto=format&fit=crop&q=80",
+            videoUrl = VIDEO_URL_2,
+            genre = "Drama",
+            language = "English, Hindi",
+            rating = 8.8,
+            durationMinutes = 135,
+            releaseYear = 2024,
+            qualities = "Auto, 1080p, 720p, 480p",
+            audioTracks = "English, Hindi, Spanish",
+            subtitles = "English, Hindi, Off",
+            isFavorite = false,
+            watchProgressSeconds = 0,
+            totalDurationSeconds = 8100,
+            isCustomUserAdded = false
+        ),
+        MovieEntity(
+            id = 4,
+            title = "Kalki Chronicles: Part 2",
+            platform = "Disney+ Hotstar",
+            description = "Mythological sci-fi blockbuster where futuristic armor and ancient cosmic weapons clash in a battle for humanity's final dawn.",
+            posterUrl = "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=800&auto=format&fit=crop&q=80",
+            bannerUrl = "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?w=1200&auto=format&fit=crop&q=80",
+            videoUrl = VIDEO_URL_6,
+            genre = "Sci-Fi",
+            language = "Hindi, Telugu, Tamil, Bengali",
+            rating = 9.1,
+            durationMinutes = 168,
+            releaseYear = 2025,
+            qualities = "Auto, 4K Ultra HD, 1080p, 720p, 480p",
+            audioTracks = "Hindi 5.1, Telugu 5.1, Tamil, Bengali",
+            subtitles = "English, Hindi, Off",
+            isFavorite = false,
+            watchProgressSeconds = 540,
+            totalDurationSeconds = 10080,
+            isCustomUserAdded = false
+        ),
+        MovieEntity(
+            id = 5,
+            title = "Speed Velocity: Mumbai Drift",
+            platform = "JioCinema",
+            description = "High-octane street racing along the coastal roads of Mumbai, featuring underground mechanics, heist chases, and nitro thrills.",
+            posterUrl = "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&auto=format&fit=crop&q=80",
+            bannerUrl = "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&auto=format&fit=crop&q=80",
+            videoUrl = VIDEO_URL_3,
+            genre = "Action",
+            language = "Hindi, Marathi, English",
+            rating = 8.4,
+            durationMinutes = 115,
+            releaseYear = 2024,
+            qualities = "Auto, 1080p, 720p, 480p, 360p",
+            audioTracks = "Hindi, Marathi, English",
+            subtitles = "English, Hindi, Off",
+            isFavorite = true,
+            watchProgressSeconds = 0,
+            totalDurationSeconds = 6900,
+            isCustomUserAdded = false
+        ),
+        MovieEntity(
+            id = 6,
+            title = "Starlight Serenade",
+            platform = "SonyLIV",
+            description = "A heartwarming romantic musical set across scenic European countryside and classical music academies.",
+            posterUrl = "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=800&auto=format&fit=crop&q=80",
+            bannerUrl = "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=1200&auto=format&fit=crop&q=80",
+            videoUrl = VIDEO_URL_4,
+            genre = "Romance",
+            language = "Hindi, English, Tamil",
+            rating = 8.7,
+            durationMinutes = 128,
+            releaseYear = 2024,
+            qualities = "Auto, 1080p, 720p, 480p",
+            audioTracks = "Hindi, English, Tamil",
+            subtitles = "English, Hindi, Off",
+            isFavorite = false,
+            watchProgressSeconds = 0,
+            totalDurationSeconds = 7680,
+            isCustomUserAdded = false
+        )
+    )
+}
